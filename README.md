@@ -143,4 +143,4 @@ SQL · Python · R · Power BI · Tableau · Microsoft Dynamics 365
 
 Building a portfolio at the intersection of health data, business intelligence, and real-world analytical impact.
 
-[LinkedIn](https://www.linkedin.com/) · [GitHub](https://github.com/PrincessUmahi)
+[LinkedIn](https://www.linkedin.com/in/adaezeumahi/) · [GitHub](https://github.com/PrincessUmahi)
